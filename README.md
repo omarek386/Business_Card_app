@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,55:396685,100:79ADAD&height=210&section=header&text=Business%20Card%20App&fontSize=46&fontColor=F0F6FA&fontAlignY=38&desc=Digital%20Business%20Card%20%E2%80%A2%20Kotlin%20%26%20Jetpack%20Compose&descSize=17&descAlignY=59&descColor=DCEEEF&animation=fadeIn" width="100%" alt="Business Card App Banner" />
+<img src="assets/banner.svg" width="100%" alt="Business Card App Banner" />
 
 <br />
 
@@ -185,4 +185,4 @@ To update the displayed name, title, or contact details, edit the `NameCard` and
 </div>
 
 <!-- Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,45:396685,100:21384A&height=110&section=footer" width="100%" alt="Footer Banner" />
+<img src="assets/footer.svg" width="100%" alt="Footer Banner" />
